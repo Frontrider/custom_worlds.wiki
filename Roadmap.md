@@ -1,5 +1,7 @@
 # Roadmap
 
+Currently planned features
+
 ## Ready
 * creating dimensions
   * custom terrain block
