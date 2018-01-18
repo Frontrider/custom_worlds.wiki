@@ -25,6 +25,6 @@
 * custom blocks
 * "global effects"
 
-Will not be added:
+##Will not be added:
 * Anything provided by COFH Core
 * Portals
